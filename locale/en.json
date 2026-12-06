@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Screenshot to chat",
+    "description": "Press a hotkey, drag a region, and the capture lands in the current conversation as an attachment. Global and in-app shortcuts are both customizable; attach immediately by default, or stash a capture and insert it in another conversation."
+  }
+}

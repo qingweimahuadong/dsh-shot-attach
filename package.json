@@ -1,0 +1,57 @@
+{
+  "name": "dsh-shot-attach",
+  "version": "0.1.0",
+  "description": "Screenshot with a hotkey and attach it to the DSH conversation: native region capture, customizable global and in-app shortcuts, one-step attach with an optional two-step stash. 热键截图并作为附件插入 DSH 对话，全局与应用内快捷键都可自定义，支持两段式暂存。",
+  "type": "module",
+  "license": "MIT",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "runtime/*.ps1",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "screenshot",
+    "capture",
+    "hotkey",
+    "attach",
+    "vision"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/qingweimahuadong/dsh-shot-attach.git"
+  },
+  "homepage": "https://github.com/qingweimahuadong/dsh-shot-attach#readme",
+  "bugs": {
+    "url": "https://github.com/qingweimahuadong/dsh-shot-attach/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+  }
+}

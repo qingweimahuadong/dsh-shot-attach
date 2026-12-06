@@ -1,0 +1,9 @@
+# dsh-shot-attach bundle patch: one Loader row for the package.
+#
+# Runtime settings (global hotkey, capture mode, two-step stash) live in the
+# plugin's own card under Plugins → 截图进对话, persisted at
+# <profile>/data/dsh-shot-attach/config.json — not in this patch, so editing
+# them never rewrites the profile layer.
+- insert:
+    - id: shot-attach
+      name: 'dsh-shot-attach'
