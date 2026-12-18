@@ -12,8 +12,10 @@
 
 - Windows 10/11（遮罩与全局热键都是 Win32 API，其他平台会明确报错）。
 - Windows PowerShell 5.1（系统自带；默认不用 PowerShell 7，可用 `DSH_POWERSHELL` 覆盖）。
-- DSH `>= 0.2.2-rc.1`。
+- DSH `0.2.2-rc.1` ～ `0.3.x`（`engines.dsh: >=0.2.2-rc.1 <0.4.0-0`）；已在 `0.3.0-rc.4` 验证。
 - 能看图的模型。自带的 `deepseek-flash` 声明了 `inputModalities: ["text", "image"]`；纯文本模型仍会收到附件，但看不到画面。
+
+DSH 0.3.0-rc.4 只调整了省略 `description` 时的 Bash 执行与显示。本插件使用的是输入框槽位、快捷键服务和附件接口，不依赖 Bash 参数结构，因此无需改动截图或插入逻辑。
 
 ## 安装
 

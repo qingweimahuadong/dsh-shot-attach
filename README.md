@@ -12,8 +12,10 @@ Screenshot with a hotkey and put the image straight into the DSH composer as an 
 
 - Windows 10/11 (the capture overlay and the global hotkey use Win32 APIs; other platforms are refused explicitly).
 - Windows PowerShell 5.1 (ships with Windows; PowerShell 7 is not required and not used by default — set `DSH_POWERSHELL` to override).
-- DSH `>= 0.2.2-rc.1`.
+- DSH `0.2.2-rc.1` through `0.3.x` (`engines.dsh: >=0.2.2-rc.1 <0.4.0-0`); verified on `0.3.0-rc.4`.
 - An image-capable model. The bundled `deepseek-flash` declares `inputModalities: ["text", "image"]`; text-only routes still receive the attachment but cannot see the picture.
+
+DSH 0.3.0-rc.4 only changes Bash execution/presentation when `description` is omitted. This plugin uses the composer dock, shortcut service and attachment APIs rather than the Bash schema, so that change needs no capture or attach code changes.
 
 ## Install
 
