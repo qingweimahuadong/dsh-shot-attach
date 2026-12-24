@@ -1,6 +1,6 @@
 {
   "name": "dsh-shot-attach",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Screenshot with a hotkey and attach it to the DSH conversation: native region capture, customizable global and in-app shortcuts, one-step attach with an optional two-step stash. 热键截图并作为附件插入 DSH 对话，全局与应用内快捷键都可自定义，支持两段式暂存。",
   "type": "module",
   "license": "MIT",

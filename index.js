@@ -663,7 +663,7 @@ export const name = PLUGIN
 export function apply(ctx) {
   const current = state()
   current.disposed = false
-  trace('apply: version=0.1.2 platform=' + process.platform + ' lifecycle=2')
+  trace('apply: version=0.1.3 platform=' + process.platform + ' lifecycle=2')
 
   try {
     if (current.pollTimer !== null) {

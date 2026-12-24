@@ -1167,7 +1167,7 @@ window.__ModuleLoader__.load({
         reportState.errors.push('settings: ' + String((error && error.message) || error))
       }
 
-      report({ kind: 'apply', version: '0.1.2', build: 'b7', locale: localeState, ...reportState })
+      report({ kind: 'apply', version: '0.1.3', build: 'b7', locale: localeState, ...reportState })
 
       // Confirm the effective chords after the registry republishes its catalog.
       window.setTimeout(() => {
