@@ -1,6 +1,6 @@
 # dsh-shot-attach
 
-> **v0.1.3 · DSH 0.3.0-rc.5 revalidation (2026-12-25):** the Host smoke suite passes **7/7** (routes, captured PNG, diagnostics, boot log) on the current Windows environment. The row is installed but intentionally disabled in the current profile; it was validated without changing that user choice. The existing `>=0.2.2-rc.1 <0.4.0-0` range accepts rc.5.
+> **v0.1.4 · DSH 0.4.0-rc.1 adaptation (2026-12-28):** declared range is now `engines.dsh: ^0.4.0-rc.1`; the Host smoke suite passes **7/7** (routes, real PNG capture, diagnostics, boot log). DSH 0.4 still provides the composer-dock, overlay, shortcut, attachment and plugin-config surfaces used here; the row stays disabled in the current profile by user choice.
 
 Screenshot with a hotkey and put the image straight into the DSH composer as an attachment. The selected model reads the picture natively — no OCR step, no separate vision plugin.
 
